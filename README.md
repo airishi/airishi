@@ -1,4 +1,4 @@
-# ๋࣭ ⭑✮💻₊ ⊹ About Me:
+About Me:
 Hello World!<br><br>
 I’m looking to collaborate on tudent projects involving backend, web development, or technology for community impact and companies like IBM, Azure, AWS<br><br> I’m looking for help with java backend development, SQL, APIs, and becoming a better developer<br><br>
 
